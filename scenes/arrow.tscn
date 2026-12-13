@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dncuuik8xd6hf"]
+
+[ext_resource type="Script" uid="uid://cawutmri1ew05" path="res://arrow.gd" id="1_q8ifc"]
+[ext_resource type="Texture2D" uid="uid://b4fawpxxgc8yw" path="res://assets/shapes_PIPO/square.png" id="2_7ckq1"]
+[ext_resource type="Texture2D" uid="uid://b4fj6txjejq2u" path="res://assets/shapes_PIPO/triangle.png" id="3_hmv1p"]
+[ext_resource type="Texture2D" uid="uid://baq8inqpo723e" path="res://assets/shapes_PIPO/elipse.png" id="4_7ckq1"]
+
+[node name="arrow" type="Node2D" unique_id=1849248084]
+z_index = 5
+scale = Vector2(3.0587687, 3.0587687)
+script = ExtResource("1_q8ifc")
+
+[node name="Square" type="Sprite2D" parent="." unique_id=1845261257]
+position = Vector2(-28.779202, 0)
+scale = Vector2(0.20338115, 0.05)
+texture = ExtResource("2_7ckq1")
+
+[node name="Triangle" type="Sprite2D" parent="." unique_id=151312014]
+position = Vector2(-10.8319, -3.6363474e-08)
+rotation = 1.5707964
+scale = Vector2(0.2, 0.21808477)
+texture = ExtResource("3_hmv1p")
+
+[node name="Square2" type="Sprite2D" parent="." unique_id=1316546498]
+modulate = Color(0, 0, 0, 1)
+z_index = -1
+position = Vector2(-28.895494, 0)
+scale = Vector2(0.25670308, 0.08705482)
+texture = ExtResource("2_7ckq1")
+
+[node name="Triangle2" type="Sprite2D" parent="." unique_id=641796195]
+modulate = Color(0, 0, 0, 1)
+z_index = -1
+position = Vector2(-10.899723, 0.13024709)
+rotation = 1.5707964
+scale = Vector2(0.32633477, 0.27822113)
+texture = ExtResource("3_hmv1p")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=87991175]
+modulate = Color(1, 0, 0, 0.4509804)
+z_index = -1
+offset_left = -44.462334
+offset_top = -22.231167
+offset_right = 43.537666
+offset_bottom = 65.76883
+scale = Vector2(0.5122807, 0.5160225)
+size_flags_horizontal = 4
+max_value = 8.0
+fill_mode = 4
+texture_progress = ExtResource("4_7ckq1")

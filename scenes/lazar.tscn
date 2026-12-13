@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://c4bfvel3kuyvs"]
+
+[ext_resource type="Script" uid="uid://b24iov2f5pqnr" path="res://scripts/Lazar.gd" id="1_dbsky"]
+[ext_resource type="Texture2D" uid="uid://csbathvuhf5tm" path="res://assets/shapes_PIPO/line.png" id="2_5ls0y"]
+[ext_resource type="AudioStream" uid="uid://doluc2fv0ebwt" path="res://assets/Sounds/thud.mp3" id="3_5ls0y"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xh4kc"]
+size = Vector2(94, 988)
+
+[node name="lazar" type="Node2D" unique_id=1245357803]
+scale = Vector2(2.8000026, 17.759998)
+script = ExtResource("1_dbsky")
+
+[node name="Line" type="Sprite2D" parent="." unique_id=1267478803]
+visible = false
+self_modulate = Color(0, 0, 0, 1)
+texture_filter = 1
+scale = Vector2(15.49643, 15.249999)
+texture = ExtResource("2_5ls0y")
+
+[node name="Line2" type="Sprite2D" parent="Line" unique_id=1054102587]
+modulate = Color(1, 0, 0, 1)
+z_index = -1
+texture_filter = 1
+scale = Vector2(1.3979324, 1.0000001)
+texture = ExtResource("2_5ls0y")
+
+[node name="Warning" type="Sprite2D" parent="." unique_id=249883209]
+modulate = Color(1, 0, 0, 0)
+z_index = -1
+texture_filter = 1
+scale = Vector2(21.662962, 15.250001)
+texture = ExtResource("2_5ls0y")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1234706205]
+scale = Vector2(1, 1.76)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=943046113]
+z_index = 1
+shape = SubResource("RectangleShape2D_xh4kc")
+
+[node name="thud" type="AudioStreamPlayer" parent="." unique_id=1791867379]
+stream = ExtResource("3_5ls0y")
+volume_db = -18.795
+pitch_scale = 0.83

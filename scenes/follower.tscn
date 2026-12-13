@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://ct7dbwuweg4i2"]
+
+[ext_resource type="Script" uid="uid://cvvbbb622ckm" path="res://scripts/follower.gd" id="1_6u40d"]
+[ext_resource type="Texture2D" uid="uid://klu6kurqpsgb" path="res://assets/shapes_PIPO/double_star.png" id="1_m6lms"]
+[ext_resource type="Texture2D" uid="uid://bf8u88j4s5cqr" path="res://assets/shapes_PIPO/donut_B.png" id="2_ow3j3"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8jgre"]
+radius = 9.497264
+
+[node name="Follower" type="Node2D" unique_id=628544216]
+z_index = 5
+scale = Vector2(2.7134478, 2.7134478)
+script = ExtResource("1_6u40d")
+
+[node name="DoubleStar" type="Sprite2D" parent="." unique_id=40903111]
+modulate = Color(1, 0, 0, 1)
+texture = ExtResource("1_m6lms")
+
+[node name="DoubleStar2" type="Sprite2D" parent="." unique_id=1693706095]
+modulate = Color(0, 0, 0, 1)
+scale = Vector2(0.8348341, 0.8348341)
+texture = ExtResource("1_m6lms")
+
+[node name="DonutB" type="Sprite2D" parent="." unique_id=418371882]
+modulate = Color(0, 0, 0, 1)
+z_index = -1
+texture = ExtResource("2_ow3j3")
+
+[node name="DonutB2" type="Sprite2D" parent="." unique_id=238809319]
+modulate = Color(1, 0, 0, 1)
+z_index = -2
+scale = Vector2(1.0593565, 1.0593565)
+texture = ExtResource("2_ow3j3")
+
+[node name="Timer" type="Timer" parent="." unique_id=580385917]
+one_shot = true
+
+[node name="Timer2" type="Timer" parent="." unique_id=347438911]
+wait_time = 3.33
+one_shot = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=305250177]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=44111114]
+scale = Vector2(5.083366, 5.083366)
+shape = SubResource("CircleShape2D_8jgre")

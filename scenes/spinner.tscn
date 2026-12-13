@@ -1,0 +1,141 @@
+[gd_scene format=3 uid="uid://b7rx5pv8j0vna"]
+
+[ext_resource type="Script" uid="uid://cwonmwhdmmmeh" path="res://scripts/spinner.gd" id="1_62wbb"]
+[ext_resource type="Texture2D" uid="uid://vyp6yhdew2u5" path="res://assets/shapes_PIPO/rsqr.png" id="1_c7hx5"]
+[ext_resource type="Texture2D" uid="uid://csbathvuhf5tm" path="res://assets/shapes_PIPO/line.png" id="2_62wbb"]
+[ext_resource type="Texture2D" uid="uid://baq8inqpo723e" path="res://assets/shapes_PIPO/elipse.png" id="3_s0slo"]
+[ext_resource type="Texture2D" uid="uid://nevr7kyj2ttw" path="res://assets/shapes_PIPO/cricle.png" id="5_6wjsw"]
+[ext_resource type="AudioStream" uid="uid://btmdbuhhmhkik" path="res://assets/Sounds/clickON.mp3" id="6_vvma1"]
+[ext_resource type="AudioStream" uid="uid://s013qdv3bi8t" path="res://assets/Sounds/ClickOFF.mp3" id="7_qt8r4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8jgre"]
+size = Vector2(8.852942, 94.852936)
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xh4kc"]
+radius = 6.69105
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8jgre"]
+radius = 32.06244
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xh4kc"]
+size = Vector2(0, 0)
+
+[node name="Spinner" type="Node2D" unique_id=67950167]
+z_index = 7
+scale = Vector2(1.6383092, 1.6383092)
+script = ExtResource("1_62wbb")
+
+[node name="spinner_origin" type="Sprite2D" parent="." unique_id=1966139040]
+modulate = Color(0, 0, 0, 1)
+z_index = 3
+scale = Vector2(0.7906977, 0.7906977)
+texture = ExtResource("1_c7hx5")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=563661122]
+z_index = 3
+position = Vector2(0, -1.7857149)
+scale = Vector2(0.7906977, 0.7906977)
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=217168440]
+position = Vector2(-0.6323527, 51.220566)
+scale = Vector2(1.1863155, 1.1863155)
+shape = SubResource("RectangleShape2D_8jgre")
+disabled = true
+
+[node name="Line2" type="Sprite2D" parent="RigidBody2D" unique_id=2138564585]
+modulate = Color(0, 0, 0, 1)
+texture_filter = 1
+scale = Vector2(3.2130527, 0.6329959)
+texture = ExtResource("2_62wbb")
+offset = Vector2(0, 60)
+
+[node name="Line" type="Sprite2D" parent="RigidBody2D" unique_id=1343542261]
+z_index = 1
+scale = Vector2(1.5003406, 0.48932084)
+texture = ExtResource("2_62wbb")
+offset = Vector2(0, 60)
+
+[node name="Area2D" type="Area2D" parent="RigidBody2D" unique_id=885895118]
+position = Vector2(0.65313864, -149.81732)
+scale = Vector2(2.2, 2.2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D/Area2D" unique_id=393628398]
+position = Vector2(5.418604e-08, 117.27272)
+scale = Vector2(5.2942157, 5.3120565)
+shape = SubResource("CircleShape2D_xh4kc")
+
+[node name="Elipse" type="Sprite2D" parent="RigidBody2D" unique_id=1544273864]
+modulate = Color(0.36212075, 0.73723847, 0.9999998, 1)
+position = Vector2(0, 108.651)
+scale = Vector2(0.8760127, 0.8760127)
+texture = ExtResource("3_s0slo")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="RigidBody2D" unique_id=1912505333]
+position = Vector2(5.9604645e-08, 107.490036)
+scale = Vector2(2.461196, 2.461196)
+shape = SubResource("CircleShape2D_8jgre")
+
+[node name="Cricle2" type="Sprite2D" parent="RigidBody2D" unique_id=843982568]
+modulate = Color(0, 0, 0, 1)
+z_index = 6
+position = Vector2(1.0038838, 107.476616)
+scale = Vector2(0.8158487, 0.8158487)
+texture = ExtResource("5_6wjsw")
+
+[node name="Cricle" type="Sprite2D" parent="RigidBody2D/Cricle2" unique_id=383659109]
+modulate = Color(0, 0, 0, 1)
+z_index = 6
+scale = Vector2(0.84434885, 0.84434885)
+texture = ExtResource("5_6wjsw")
+
+[node name="Cricle3" type="Sprite2D" parent="RigidBody2D" unique_id=1276198859]
+z_index = 4
+position = Vector2(1.0038841, 107.476616)
+scale = Vector2(0.991817, 0.991817)
+texture = ExtResource("5_6wjsw")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=69327096]
+z_index = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1554901801]
+shape = SubResource("RectangleShape2D_xh4kc")
+disabled = true
+
+[node name="PinJoint2D2" type="PinJoint2D" parent="." unique_id=1860136143]
+node_a = NodePath("../StaticBody2D")
+node_b = NodePath("../RigidBody2D")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1871682324]
+scale = Vector2(0.79069775, 0.79069775)
+rect = Rect2(-42.909676, -42.909676, 85.81935, 85.81935)
+show_rect = false
+enable_node_path = NodePath("../spinner_origin")
+
+[node name="Rsqr" type="Sprite2D" parent="." unique_id=1285756981]
+show_behind_parent = true
+z_index = 3
+texture = ExtResource("1_c7hx5")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=484616234]
+modulate = Color(1, 0, 0.016666412, 1)
+offset_left = -80.00001
+offset_top = -80.0
+offset_right = 7.9999924
+offset_bottom = 8.0
+scale = Vector2(1.8313676, 1.8447443)
+max_value = 8.0
+fill_mode = 4
+texture_progress = ExtResource("3_s0slo")
+
+[node name="clickon" type="AudioStreamPlayer" parent="." unique_id=774174010]
+stream = ExtResource("6_vvma1")
+volume_db = -20.07
+
+[node name="clickoff" type="AudioStreamPlayer" parent="." unique_id=965458609]
+stream = ExtResource("7_qt8r4")
+volume_db = -11.86
+
+[connection signal="input_event" from="RigidBody2D/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="RigidBody2D/Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="RigidBody2D/Area2D" to="." method="_on_area_2d_mouse_exited"]

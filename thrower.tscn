@@ -1,0 +1,82 @@
+[gd_scene format=3 uid="uid://dl6bmwqrinbcn"]
+
+[ext_resource type="Script" uid="uid://b1rwtyv77kxtp" path="res://thrower.tscn.gd" id="1_3wem1"]
+[ext_resource type="Texture2D" uid="uid://baq8inqpo723e" path="res://assets/shapes_PIPO/elipse.png" id="2_438j4"]
+[ext_resource type="Texture2D" uid="uid://nevr7kyj2ttw" path="res://assets/shapes_PIPO/cricle.png" id="3_vncx5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xh4kc"]
+radius = 6.69105
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8jgre"]
+radius = 32.06244
+
+[node name="thrower" type="Node2D" unique_id=67950167]
+z_index = 7
+scale = Vector2(0.75, 0.75)
+script = ExtResource("1_3wem1")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=563661122]
+z_index = 3
+scale = Vector2(0.7906977, 0.7906977)
+collision_mask = 2
+
+[node name="Area2D" type="Area2D" parent="RigidBody2D" unique_id=885895118]
+scale = Vector2(2.2, 2.2)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D/Area2D" unique_id=393628398]
+position = Vector2(0, 117.00004)
+scale = Vector2(3.282258, 3.282258)
+shape = SubResource("CircleShape2D_xh4kc")
+
+[node name="Elipse" type="Sprite2D" parent="RigidBody2D" unique_id=1544273864]
+modulate = Color(0.36212075, 0.73723847, 0.9999998, 1)
+scale = Vector2(0.65218544, 0.65218544)
+texture = ExtResource("2_438j4")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="RigidBody2D" unique_id=1912505333]
+scale = Vector2(1.0716709, 1.0716709)
+shape = SubResource("CircleShape2D_8jgre")
+
+[node name="Cricle2" type="Sprite2D" parent="RigidBody2D" unique_id=843982568]
+modulate = Color(0, 0, 0, 1)
+z_index = 6
+scale = Vector2(0.6073938, 0.6073938)
+texture = ExtResource("3_vncx5")
+
+[node name="Cricle" type="Sprite2D" parent="RigidBody2D/Cricle2" unique_id=383659109]
+modulate = Color(0, 0, 0, 1)
+z_index = 6
+scale = Vector2(0.84434885, 0.84434885)
+texture = ExtResource("3_vncx5")
+
+[node name="Cricle3" type="Sprite2D" parent="RigidBody2D" unique_id=1276198859]
+z_index = 4
+scale = Vector2(0.738401, 0.738401)
+texture = ExtResource("3_vncx5")
+
+[node name="TextureProgressBar" type="TextureProgressBar" parent="RigidBody2D" unique_id=484616234]
+modulate = Color(1, 0, 0.016666412, 1)
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -53.960777
+offset_top = -57.33334
+offset_right = 34.039223
+offset_bottom = 30.66666
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.2808323, 1.2901878)
+fill_mode = 4
+texture_progress = ExtResource("2_438j4")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=1871682324]
+scale = Vector2(0.79069775, 0.79069775)
+rect = Rect2(-42.909676, -42.909676, 85.81935, 85.81935)
+show_rect = false
+enable_node_path = NodePath("")
+
+[connection signal="input_event" from="RigidBody2D/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="RigidBody2D/Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="RigidBody2D/Area2D" to="." method="_on_area_2d_mouse_exited"]

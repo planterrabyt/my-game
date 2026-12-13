@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://ckkffwvqoifcp"]
+
+[ext_resource type="Script" uid="uid://rbqueeusgjy3" path="res://scripts/no_touch_rect.gd" id="1_md106"]
+[ext_resource type="Texture2D" uid="uid://b4fawpxxgc8yw" path="res://assets/shapes_PIPO/square.png" id="1_qhqsp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_md106"]
+size = Vector2(878, 346)
+
+[node name="no_touch_rect" type="Node2D" unique_id=986092525]
+z_index = 5
+scale = Vector2(0.2, 0.467)
+script = ExtResource("1_md106")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=467282089]
+scale = Vector2(0.87328506, 0.87328506)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1037943827]
+shape = SubResource("RectangleShape2D_md106")
+
+[node name="Square" type="Sprite2D" parent="." unique_id=384404569]
+modulate = Color(0, 0, 0, 1)
+z_index = -1
+scale = Vector2(7.2254944, 2.565403)
+texture = ExtResource("1_qhqsp")
+
+[node name="Square2" type="Sprite2D" parent="." unique_id=1932282769]
+modulate = Color(1, 0, 0, 1)
+show_behind_parent = true
+z_index = -1
+scale = Vector2(8.622641, 3.0610375)
+texture = ExtResource("1_qhqsp")
+
+[node name="Square3" type="Sprite2D" parent="." unique_id=1416860876]
+modulate = Color(1, 0, 0, 1)
+show_behind_parent = true
+z_index = -1
+scale = Vector2(8.622641, 3.0610375)
+texture = ExtResource("1_qhqsp")
+
+[connection signal="mouse_entered" from="Area2D" to="." method="_on_area_2d_mouse_entered"]
+[connection signal="mouse_exited" from="Area2D" to="." method="_on_area_2d_mouse_exited"]

@@ -1,0 +1,475 @@
+[gd_scene format=3 uid="uid://bt2pe2a32ni7h"]
+
+[ext_resource type="Script" uid="uid://boqgxuiuk1ohn" path="res://scripts/Spawn.gd" id="1_5vw27"]
+[ext_resource type="Script" uid="uid://cr2u21a7gj4yp" path="res://scripts/camera_2d.gd" id="2_5vw27"]
+[ext_resource type="Texture2D" uid="uid://b4fawpxxgc8yw" path="res://assets/shapes_PIPO/square.png" id="3_kek77"]
+[ext_resource type="Texture2D" uid="uid://dwrcrid156ege" path="res://frame0000.png" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://br5fw3b4jbrvw" path="res://rich_text_label.gd" id="6_7mycd"]
+[ext_resource type="PackedScene" uid="uid://b1w707s0oa42a" path="res://scenes/button.tscn" id="6_272bh"]
+[ext_resource type="Texture2D" uid="uid://vyp6yhdew2u5" path="res://assets/shapes_PIPO/rsqr.png" id="7_272bh"]
+[ext_resource type="Texture2D" uid="uid://csbathvuhf5tm" path="res://assets/shapes_PIPO/line.png" id="7_w48qg"]
+[ext_resource type="Texture2D" uid="uid://b4fj6txjejq2u" path="res://assets/shapes_PIPO/triangle.png" id="8_vivmo"]
+[ext_resource type="PackedScene" uid="uid://b5nb3l4rj5ne2" path="res://scenes/moving_button.tscn" id="10_2cqfq"]
+[ext_resource type="PackedScene" uid="uid://ckkffwvqoifcp" path="res://scenes/no_touch_rect.tscn" id="11_yaehf"]
+[ext_resource type="PackedScene" uid="uid://b7rx5pv8j0vna" path="res://scenes/spinner.tscn" id="12_074og"]
+[ext_resource type="Texture2D" uid="uid://baq8inqpo723e" path="res://assets/shapes_PIPO/elipse.png" id="13_cegan"]
+[ext_resource type="Texture2D" uid="uid://nevr7kyj2ttw" path="res://assets/shapes_PIPO/cricle.png" id="14_82xsv"]
+
+[node name="Main" type="Node2D" unique_id=1959368010]
+script = ExtResource("1_5vw27")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1550611779]
+zoom = Vector2(0.4, 0.4)
+script = ExtResource("2_5vw27")
+
+[node name="Square" type="Sprite2D" parent="." unique_id=2392946]
+z_index = -5
+scale = Vector2(75, -36.363)
+texture = ExtResource("3_kek77")
+metadata/_edit_lock_ = true
+
+[node name="roundtimer" type="Timer" parent="." unique_id=1646672481]
+
+[node name="clicktimer" type="Timer" parent="." unique_id=929513200]
+
+[node name="enemytimer" type="Timer" parent="." unique_id=1772305546]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1545047889]
+
+[node name="Frame0000" type="Sprite2D" parent="." unique_id=691585019]
+modulate = Color(0.75060606, 0.75060606, 0.75060606, 0.37254903)
+z_index = -5
+position = Vector2(1, -2)
+scale = Vector2(2, 2)
+texture = ExtResource("4_1bvp3")
+metadata/_edit_lock_ = true
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1352349042]
+modulate = Color(0, 0, 0, 0.30588236)
+z_index = -2
+offset_left = -8259.0
+offset_top = -2131.0
+offset_right = 8042.0
+offset_bottom = 1955.0
+theme_override_font_sizes/normal_font_size = 3000
+text = "11"
+autowrap_mode = 0
+tab_size = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters = 10
+visible_ratio = 5.0
+script = ExtResource("6_7mycd")
+
+[node name="RichTextLabel2" type="RichTextLabel" parent="." unique_id=1155946890]
+modulate = Color(0, 0, 0, 0.30588236)
+z_index = -2
+offset_left = -543.0
+offset_top = -1332.0
+offset_right = 15758.0
+offset_bottom = 2754.0
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "11"
+autowrap_mode = 0
+tab_size = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters = 5
+visible_ratio = 2.5
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="." unique_id=1357605848]
+modulate = Color(0, 0, 0, 0.30588236)
+z_index = -2
+offset_left = -543.0
+offset_top = 1081.0
+offset_right = 15758.0
+offset_bottom = 5167.0
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "11"
+autowrap_mode = 0
+tab_size = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters = 5
+visible_ratio = 2.5
+
+[node name="YouWin" type="RichTextLabel" parent="." unique_id=1488889937]
+visible = false
+modulate = Color(0, 0.56078434, 0, 0.5529412)
+offset_left = -5640.0005
+offset_top = -1155.0
+offset_right = 131928.83
+offset_bottom = 103481.914
+rotation = -0.49218285
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3014
+text = "YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! YOU WIN! "
+autowrap_mode = 1
+tab_size = 0
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters = 99999
+visible_ratio = 13.100878
+
+[node name="Tutorials" type="Node" parent="." unique_id=1535108775]
+
+[node name="Buttontut" parent="Tutorials" unique_id=1557393524 instance=ExtResource("6_272bh")]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(515, -201)
+script = null
+
+[node name="Line" type="Sprite2D" parent="Tutorials/Buttontut" unique_id=17096012]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-189.59402, 0.6205292)
+rotation = -1.5624194
+scale = Vector2(2.5223603, -0.92797184)
+texture = ExtResource("7_w48qg")
+
+[node name="Triangle" type="Sprite2D" parent="Tutorials/Buttontut" unique_id=723499301]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-146.18134, -2.2107391)
+rotation = 1.5563993
+scale = Vector2(0.94375426, 0.94375426)
+texture = ExtResource("8_vivmo")
+
+[node name="Rsqr" type="Sprite2D" parent="Tutorials/Buttontut" unique_id=1464130624]
+position = Vector2(-478.4834, 227.44467)
+scale = Vector2(16.899788, 8.369882)
+texture = ExtResource("7_272bh")
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="Tutorials/Buttontut" unique_id=1373999939]
+modulate = Color(0, 0, 0, 1)
+offset_left = -1225.9366
+offset_top = -163.26947
+offset_right = 15075.063
+offset_bottom = 3606.0496
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "Click me
+"
+autowrap_mode = 0
+tab_size = 0
+horizontal_alignment = 1
+visible_characters = 200
+visible_ratio = 25.0
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="Tutorials/Buttontut" unique_id=816004486]
+modulate = Color(0, 0, 0, 1)
+offset_left = -1185.3553
+offset_top = 52.85025
+offset_right = 21043.215
+offset_bottom = 8609.204
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "If you take too long you lose
+"
+autowrap_mode = 2
+tab_size = 0
+horizontal_alignment = 1
+
+[node name="MovingButton" parent="Tutorials" unique_id=1296261660 instance=ExtResource("10_2cqfq")]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(513, -189)
+script = null
+
+[node name="Line" type="Sprite2D" parent="Tutorials/MovingButton" unique_id=2103349292]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-202.9171, 28.255999)
+rotation = -1.5624194
+scale = Vector2(3.1921966, -1.1744033)
+texture = ExtResource("7_w48qg")
+
+[node name="Triangle" type="Sprite2D" parent="Tutorials/MovingButton" unique_id=1895513884]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-147.97575, 24.672846)
+rotation = 1.5563993
+scale = Vector2(1.1943768, 1.1943768)
+texture = ExtResource("8_vivmo")
+
+[node name="Rsqr" type="Sprite2D" parent="Tutorials/MovingButton" unique_id=534615666]
+position = Vector2(-568.52374, 315.31537)
+scale = Vector2(21.387682, 10.592581)
+texture = ExtResource("7_272bh")
+
+[node name="RichTextLabel3" type="RichTextLabel" parent="Tutorials/MovingButton" unique_id=2025989218]
+modulate = Color(0, 0, 0, 1)
+offset_left = -1330.5359
+offset_top = -120.63208
+offset_right = 14970.464
+offset_bottom = 3648.687
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "Click me
+"
+autowrap_mode = 0
+tab_size = 0
+horizontal_alignment = 1
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="Tutorials/MovingButton" unique_id=1790768450]
+modulate = Color(0, 0, 0, 1)
+offset_left = -1341.2853
+offset_top = 99.13328
+offset_right = 20887.285
+offset_bottom = 8655.486
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "He runs pretty fast
+"
+autowrap_mode = 2
+tab_size = 0
+horizontal_alignment = 1
+
+[node name="no_touch_rect_tut" parent="Tutorials" unique_id=986092525 instance=ExtResource("11_yaehf")]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(615, -5)
+script = null
+
+[node name="Line" type="Sprite2D" parent="Tutorials/no_touch_rect_tut" unique_id=232660570]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-979.46747, 7.831856)
+rotation = -1.5512383
+scale = Vector2(5.723994, -4.9162436)
+skew = -0.015970469
+texture = ExtResource("7_w48qg")
+
+[node name="Triangle" type="Sprite2D" parent="Tutorials/no_touch_rect_tut" unique_id=250075196]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-749.46747, 1.4078445)
+rotation = 1.5371897
+scale = Vector2(2.142315, 4.9995756)
+skew = 0.027440548
+texture = ExtResource("8_vivmo")
+
+[node name="Square4" type="Sprite2D" parent="Tutorials/no_touch_rect_tut" unique_id=1562154567]
+show_behind_parent = true
+z_index = -5
+position = Vector2(-2920, 301.92722)
+scale = Vector2(5, 2.1413276)
+texture = ExtResource("3_kek77")
+
+[node name="Rsqr" type="Sprite2D" parent="Tutorials/no_touch_rect_tut/Square4" unique_id=927821359]
+position = Vector2(30, -123.999985)
+scale = Vector2(19.744184, 8.868709)
+texture = ExtResource("7_272bh")
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="Tutorials/no_touch_rect_tut/Square4" unique_id=211148574]
+modulate = Color(0, 0, 0, 1)
+offset_left = -789.0
+offset_top = -281.0
+offset_right = 15512.0
+offset_bottom = 3488.3193
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "Dont touch
+"
+autowrap_mode = 0
+tab_size = 0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Spinnertut" parent="Tutorials" unique_id=67950167 instance=ExtResource("12_074og")]
+visible = false
+modulate = Color(1, 1, 1, 0)
+position = Vector2(611, -2)
+script = null
+
+[node name="Line" type="Sprite2D" parent="Tutorials/Spinnertut" unique_id=1394008597]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-117.12898, 0.40131414)
+rotation = -1.5624194
+scale = Vector2(1.6313694, -0.6001778)
+texture = ExtResource("7_w48qg")
+
+[node name="Triangle" type="Sprite2D" parent="Tutorials/Spinnertut" unique_id=174472081]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-89.05127, -1.42985)
+rotation = 1.5563993
+scale = Vector2(0.6103852, 0.61038524)
+texture = ExtResource("8_vivmo")
+
+[node name="Square4" type="Sprite2D" parent="Tutorials/Spinnertut" unique_id=461809284]
+show_behind_parent = true
+z_index = -5
+position = Vector2(-354.02353, 84.23319)
+scale = Vector2(0.61038536, 0.61038536)
+texture = ExtResource("3_kek77")
+
+[node name="Rsqr" type="Sprite2D" parent="Tutorials/Spinnertut/Square4" unique_id=1898835260]
+position = Vector2(30, -123.999985)
+scale = Vector2(19.744184, 8.868709)
+texture = ExtResource("7_272bh")
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="Tutorials/Spinnertut/Square4" unique_id=66879863]
+modulate = Color(0, 0, 0, 1)
+offset_left = -789.0
+offset_top = -281.0
+offset_right = 15512.0
+offset_bottom = 3488.3193
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "Spin Me
+"
+autowrap_mode = 0
+tab_size = 0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Beam_tut" type="Sprite2D" parent="Tutorials" unique_id=1799482448]
+visible = false
+modulate = Color(1, 1, 1, 0)
+self_modulate = Color(0, 0, 0, 1)
+z_index = 5
+texture_filter = 1
+position = Vector2(643.9999, -26)
+rotation = -0.43111598
+scale = Vector2(5.5804076, 5.491666)
+texture = ExtResource("7_w48qg")
+
+[node name="Line2" type="Sprite2D" parent="Tutorials/Beam_tut" unique_id=163229131]
+modulate = Color(1, 0, 0, 1)
+z_index = -1
+texture_filter = 1
+scale = Vector2(1.4727852, 1.0535455)
+texture = ExtResource("7_w48qg")
+
+[node name="Line" type="Sprite2D" parent="Tutorials/Beam_tut" unique_id=930082778]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-49.66674, -17.47057)
+rotation = -1.1374443
+scale = Vector2(0.48528874, -0.17672046)
+skew = 0.01234448
+texture = ExtResource("7_w48qg")
+
+[node name="Triangle" type="Sprite2D" parent="Tutorials/Beam_tut" unique_id=498893789]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(-41.95321, -14.466528)
+rotation = 1.9816141
+scale = Vector2(0.1816228, 0.17967595)
+skew = 0.011866212
+texture = ExtResource("8_vivmo")
+
+[node name="Square4" type="Sprite2D" parent="Tutorials/Beam_tut" unique_id=1418485576]
+show_behind_parent = true
+z_index = -5
+position = Vector2(-111.92869, -19.84578)
+rotation = 0.4372335
+scale = Vector2(0.17970741, 0.18159176)
+skew = -0.012171745
+texture = ExtResource("3_kek77")
+
+[node name="Rsqr" type="Sprite2D" parent="Tutorials/Beam_tut/Square4" unique_id=1096922630]
+position = Vector2(30, -123.999985)
+scale = Vector2(19.744184, 8.868709)
+texture = ExtResource("7_272bh")
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="Tutorials/Beam_tut/Square4" unique_id=407496162]
+modulate = Color(0, 0, 0, 1)
+anchors_preset = -1
+anchor_bottom = 33.91124
+offset_left = -710.00006
+offset_top = -418.00006
+offset_right = 15591.0
+offset_bottom = 3351.3193
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "Dodge the beam"
+autowrap_mode = 1
+tab_size = 0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Evil_Tut" type="Sprite2D" parent="Tutorials" unique_id=886290041]
+visible = false
+modulate = Color(1, 1, 1, 0)
+show_behind_parent = true
+z_index = -1
+position = Vector2(31.000061, 136.00003)
+scale = Vector2(0.9999999, 1)
+texture = ExtResource("3_kek77")
+
+[node name="Elipse" type="Sprite2D" parent="Tutorials/Evil_Tut" unique_id=561221404]
+modulate = Color(0.95000005, 1, 0, 1)
+z_index = 4
+position = Vector2(615.99994, -136.00002)
+scale = Vector2(1.5844027, 1.5844024)
+texture = ExtResource("13_cegan")
+
+[node name="Cricle2" type="Sprite2D" parent="Tutorials/Evil_Tut/Elipse" unique_id=1343153876]
+modulate = Color(0, 0, 0, 1)
+z_index = 5
+scale = Vector2(0.9710153, 0.9710153)
+texture = ExtResource("14_82xsv")
+
+[node name="Cricle" type="Sprite2D" parent="Tutorials/Evil_Tut/Elipse/Cricle2" unique_id=814437431]
+modulate = Color(0, 0, 0, 1)
+scale = Vector2(0.84434885, 0.84434885)
+texture = ExtResource("14_82xsv")
+
+[node name="Rsqr" type="Sprite2D" parent="Tutorials/Evil_Tut" unique_id=980027643]
+position = Vector2(30, -123.999985)
+scale = Vector2(19.744184, 8.868709)
+texture = ExtResource("7_272bh")
+
+[node name="RichTextLabel4" type="RichTextLabel" parent="Tutorials/Evil_Tut" unique_id=207089010]
+modulate = Color(0, 0, 0, 1)
+anchors_preset = -1
+anchor_bottom = 33.91124
+offset_left = -692.00006
+offset_top = -443.00006
+offset_right = 15609.0
+offset_bottom = 3326.3193
+scale = Vector2(0.06685091, 0.06685091)
+theme_override_font_sizes/normal_font_size = 3000
+text = "spawns 2 lazars"
+autowrap_mode = 2
+tab_size = 0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="RichTextLabel5" type="RichTextLabel" parent="Tutorials/Evil_Tut" unique_id=538675041]
+modulate = Color(0, 0, 0, 1)
+anchors_preset = -1
+anchor_right = 317.94046
+anchor_bottom = 33.91124
+offset_left = -657.0001
+offset_top = 53.999943
+offset_right = 15644.0
+offset_bottom = 3823.3193
+scale = Vector2(0.02289773, 0.02289773)
+theme_override_font_sizes/normal_font_size = 3000
+text = "(you still have to click it though)"
+autowrap_mode = 2
+tab_size = 0
+horizontal_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="Line" type="Sprite2D" parent="Tutorials/Evil_Tut" unique_id=1932985543]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(321.1065, -133.34254)
+rotation = -1.5624194
+scale = Vector2(2.6726875, -0.98327684)
+texture = ExtResource("7_w48qg")
+
+[node name="Triangle" type="Sprite2D" parent="Tutorials/Evil_Tut" unique_id=232767318]
+modulate = Color(0, 0, 0, 1)
+z_index = 1
+position = Vector2(367.10654, -136.34254)
+rotation = 1.5563993
+scale = Vector2(0.99999964, 0.9999999)
+texture = ExtResource("8_vivmo")
